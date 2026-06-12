@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<title>Happy Birthday Rafa 💖</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:'Poppins',Arial,sans-serif;
+background:linear-gradient(135deg,#ffd6e7,#ffcce0,#ffe9f3);
+min-height:100vh;
+overflow-x:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+.card{
+max-width:800px;
+width:100%;
+background:rgba(255,255,255,.22);
+backdrop-filter:blur(18px);
+border-radius:30px;
+padding:35px;
+box-shadow:0 20px 60px rgba(255,105,180,.25); border:1px solid rgba(255,255,255,.45);
+text-align:center;
+position:relative;
+z-index:2;
+animation:fadeIn .9s ease;
+}
+h1{font-size:3rem;margin-bottom:15px}
+#typedText{
+font-size:1.15rem;
+line-height:1.8;
+min-height:130px;
+}
+button{
+background:linear-gradient(135deg,#ff6fa4,#ff9dc2);
+color:white;
+border:none;
+padding:14px 28px;
+border-radius:16px;
+font-size:1rem;
+cursor:pointer;
+transition:.25s;
+}
+button:hover{transform:scale(1.05)}
+#secret{display:none;margin-top:25px;text-align:left}
+.fact{
+background:rgba(255,255,255,.5);
+padding:14px;
+border-radius:14px;
+margin:10px 0;
+}
+.meter{margin:18px 0}
+.bar{
+height:14px;background:#eee;border-radius:999px;overflow:hidden
+}
+.fill{
+height:100%;
+border-radius:999px;
+background:linear-gradient(90deg,#ff73a5,#ffb2cb);
+animation:grow 2s ease;
+}
+.float{
+position:fixed;
+font-size:24px;
+animation:floatDown linear forwards;
+opacity:.75;
+pointer-events:none;
+}
+@keyframes floatDown{
+from{transform:translateY(-10vh)}
+to{transform:translateY(110vh)}
+}
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(20px)}
+to{opacity:1;transform:translateY(0)}
+}
+@keyframes grow{
+from{width:0}
+}
+#countdown{
+font-size:1.3rem;
+font-weight:bold;
+margin-top:15px;
+display:none;
+}
+
+.reveal{
+animation:slideUp .7s ease forwards;
+}
+.glow-btn{
+animation:pulse 2s infinite;
+box-shadow:0 0 18px rgba(255,105,180,.45);
+}
+.stat-card{
+background:rgba(255,255,255,.55);
+padding:18px;
+border-radius:18px;
+margin:18px 0;
+backdrop-filter:blur(10px);
+}
+.stat{
+display:flex;
+justify-content:space-between;
+padding:8px 0;
+font-weight:bold;
+}
+@keyframes slideUp{
+to{opacity:1;transform:translateY(0)}
+}
+@keyframes pulse{
+0%,100%{transform:scale(1)}
+50%{transform:scale(1.04)}
+}
+body{
+background:
+radial-gradient(circle at top left,#ffd4e5,#ffc0da,#ffe6f0);
+}
+
+.card::before{
+content:'';
+position:absolute;
+top:0;
+left:-120%;
+width:60%;
+height:100%;
+background:linear-gradient(120deg,transparent,rgba(255,255,255,.25),transparent);
+transform:skewX(-25deg);
+animation:shine 8s infinite;
+}
+.fact:hover,.stat-card:hover{
+transform:translateY(-4px);
+transition:.3s ease;
+box-shadow:0 10px 30px rgba(255,105,180,.18);
+}
+.balloon{
+position:fixed;
+font-size:42px;
+z-index:1;
+animation:floatBalloon 6s ease-in-out infinite alternate;
+}
+.balloon.left{left:20px;top:80px;}
+.balloon.right{right:20px;top:120px;animation-delay:2s;}
+@keyframes shine{
+0%{left:-120%;}
+20%{left:140%;}
+100%{left:140%;}
+}
+@keyframes floatBalloon{
+from{transform:translateY(0);}
+to{transform:translateY(-20px);}
+}
+
+@media(max-width:700px){
+.card{
+padding:24px;
+border-radius:28px;
+}
+h1{
+font-size:2.3rem;
+}
+#typedText{
+font-size:1rem;
+line-height:1.7;
+}
+button{
+width:100%;
+}
+}
+</style>
+</head>
+<body>
+<div class="balloon left">🎈</div>
+<div class="balloon right">🎀</div>
+
+<div class="card">
+<h1>🎂 Happyy Birthday Rafa 🎉💖</h1>
+
+<p id="typedText"></p>
+
+<button class="glow-btn" onclick="startReveal()">🎁 Open Confidential Rafa Data</button>
+
+<div id="countdown"></div>
+
+<div id="secret">
+<div id="accessGranted" style="display:none;font-size:1.4rem;
+margin-bottom:20px;font-weight:bold;color:#ff4f8b;">
+✨ Access Granted: Confidential Rafa Data ✨
+</div>
+<h2 style="opacity:0;transform:translateY(20px);" class="reveal">📜 Rafa Facts</h2>
+
+<div class="fact">1. Professional tea and lore provider ☕</div>
+<div class="fact">2. Hates all baikka people 😝</div>
+<div class="fact">3. Loves BRAC hates to admit 🎓</div>
+<div class="fact">4. Insane makeup skills (people steal lipstick from her) 💄</div>
+<div class="fact">5. Sweetest chatgaiya in Dhaka 💖</div>
+
+<h2>📊 Certified Rafa Meters</h2>
+
+<div class="meter">☕ Tea & Lore Meter
+<div class="bar"><div class="fill" style="width:98%"></div></div></div>
+
+<div class="meter">🗣️ Yapping Capacity Meter
+<div class="bar"><div class="fill" style="width:95%"></div></div></div>
+
+<div class="meter">🥲 Panauti Energy Meter
+<div class="bar"><div class="fill" style="width:92%"></div></div></div>
+
+<div class="meter">🤩 Makeup Skill Meter
+<div class="bar"><div class="fill" style="width:100%"></div></div></div>
+
+<div class="meter">🙄 Ragebait Mastery Meter
+<div class="bar"><div class="fill" style="width:97%"></div></div></div>
+
+
+<div class="stat-card reveal" style="animation-delay:1.5s">
+<h2>🧠 Rafa.exe Stats</h2>
+<div class="stat"><span>☕ Tea Consumption</span><span>999+ cups</span></div>
+<div class="stat"><span>📜 Lore Storage</span><span>Unlimited</span></div>
+<div class="stat"><span>🎓 BRAC Complaining</span><span>97%</span></div>
+<div class="stat"><span>💄 Makeup Slay Rate</span><span>100%</span></div>
+<div class="stat"><span>😝 Baikka Tolerance</span><span>0%</span></div>
+</div>
+
+<p class="reveal" style="text-align:center;margin-top:30px;font-size:1.1rem;animation-delay:2.2s">
+💖 You are simply the best!! 💖
+</p>
+
+</div>
+</div>
+
+<script>
+const msg = `Happiest birthday to youuu Rafa 💖
+I know my entry was pretty late into your life,
+but somehow it feels like I've known you forever.
+You're genuinely one of the best people I've met in uni life.
+Please never stop providing tea & lore 😭☕
+Hope life gives you all the happiness you deserve 🥳`;
+
+let i=0;
+function typeText(){
+ if(i<msg.length){
+ document.getElementById("typedText").innerHTML += msg.charAt(i);
+ i++;
+ setTimeout(typeText,28);
+ }
+}
+typeText();
+
+function startReveal(){
+ const c=document.getElementById("countdown");
+ c.style.display='block';
+ let n=3;
+ c.innerHTML='🎁 Confidential Rafa Data opening in '+n+'...';
+ const interval=setInterval(()=>{
+ n--;
+ if(n>0){
+ c.innerHTML='🎁 Confidential Rafa Data opening in '+n+'...';
+ } else {
+ clearInterval(interval);
+ c.style.display='none';
+ 
+document.getElementById('accessGranted').style.display='block';
+setTimeout(()=>{
+document.getElementById('secret').style.display='block';
+animateReveal();
+},500);
+
+ 
+confettiBoom();
+
+ }
+ },1000)
+}
+
+function confettiBoom(){
+ for(let i=0;i<90;i++){
+ let el=document.createElement('div');
+ el.className='float';
+ el.innerHTML=['💖','🎉','✨','🥳','🎂','💄','☕'][Math.floor(Math.random()*7)];
+ el.style.left=Math.random()*100+'vw';
+ el.style.animationDuration=(3+Math.random()*4)+'s';
+ document.body.appendChild(el);
+ setTimeout(()=>el.remove(),7000);
+ }
+}
+
+setInterval(()=>{
+ let el=document.createElement('div');
+ el.className='float';
+ el.innerHTML=['💖','✨','🎀','🥳'][Math.floor(Math.random()*4)];
+ el.style.left=Math.random()*100+'vw';
+ el.style.animationDuration=(6+Math.random()*5)+'s';
+ document.body.appendChild(el);
+ setTimeout(()=>el.remove(),9000);
+},500);
+</script>
+
+</body>
+</html>
+
+<script>
+function animateReveal(){
+document.querySelectorAll('.fact,.meter,.reveal,.stat-card').forEach((el,i)=>{
+el.style.opacity='0';
+el.style.transform='translateY(20px)';
+setTimeout(()=>{
+el.style.transition='all .7s ease';
+el.style.opacity='1';
+el.style.transform='translateY(0)';
+}, i*250);
+});
+}
+</script>
